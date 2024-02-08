@@ -1,4 +1,6 @@
-string root = chs('root_proxy_path');
+## Import proxy
+
+# string root = chs('root_proxy_path');
 
 
 //Import different plants cache
