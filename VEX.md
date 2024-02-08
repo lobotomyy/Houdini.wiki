@@ -28,4 +28,4 @@ string sprintf(string,...)
 
 string itoa(int)
 
-
+sprintf("%03d", @Frame);   _//return frame num into $F3 format_
