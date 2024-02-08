@@ -15,3 +15,17 @@ vector4 rotation = quaternion(angle,axis);
 p@orient = qmultiply(p@orient,rotation);
 
 
+# Return to Integer
+ceil(float)
+
+floor(float)
+
+integer(float)
+
+# Convert integer to string
+
+string sprintf(string,...)
+
+string itoa(int)
+
+
